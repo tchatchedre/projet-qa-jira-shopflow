@@ -39,6 +39,3 @@ Fonctionnalités testées :
 - Jira
 - GitHub
 - Documentation Markdown
-
-## Conseil
-Tu peux publier ce projet sur GitHub et recréer le board dans Jira à partir des CSV.
