@@ -1,0 +1,7 @@
+﻿Issue Type,Summary,Description,Priority,Labels
+Story,Connexion utilisateur,"En tant qu'utilisateur, je veux me connecter afin d'accéder à mon espace client.",High,"qa,shopflow,login"
+Story,Recherche produit,"En tant qu'utilisateur, je veux rechercher un produit afin de trouver rapidement un article.",Medium,"qa,shopflow,search"
+Story,Ajout au panier,"En tant qu'utilisateur, je veux ajouter un produit au panier afin de préparer ma commande.",High,"qa,shopflow,cart"
+Story,Retrait du panier,"En tant qu'utilisateur, je veux retirer un produit du panier afin de modifier ma commande.",Medium,"qa,shopflow,cart"
+Story,Checkout,"En tant qu'utilisateur, je veux renseigner mes informations de livraison afin de poursuivre ma commande.",Highest,"qa,shopflow,checkout"
+Story,Confirmation de commande,"En tant qu'utilisateur, je veux voir une confirmation de commande afin d'être rassuré sur la validation de mon achat.",High,"qa,shopflow,checkout"

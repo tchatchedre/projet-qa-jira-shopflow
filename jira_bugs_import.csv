@@ -1,0 +1,6 @@
+﻿Issue Type,Summary,Description,Priority,Labels
+Bug,Message d'erreur de login peu visible,Étapes: saisir des identifiants invalides puis valider. Résultat observé: message affiché mais peu mis en évidence. Résultat attendu: message d'erreur clair et immédiatement visible.,Medium,"qa,shopflow,bug,login"
+Bug,Produit non ajouté au panier,Étapes: ouvrir une fiche produit puis cliquer sur Ajouter au panier. Résultat observé: le panier ne se met pas à jour. Résultat attendu: le produit est ajouté et le compteur change.,High,"qa,shopflow,bug,cart"
+Bug,Bouton retirer inopérant,Étapes: ouvrir le panier puis cliquer sur Retirer. Résultat observé: le produit reste dans le panier. Résultat attendu: le produit disparaît.,High,"qa,shopflow,bug,cart"
+Bug,Champ Nom non saisissable au checkout,Étapes: ouvrir le checkout et tenter de remplir le champ nom. Résultat observé: le curseur revient au champ précédent. Résultat attendu: le champ est modifiable.,Highest,"qa,shopflow,bug,checkout"
+Bug,Absence de total panier,Étapes: ajouter plusieurs produits puis ouvrir le panier. Résultat observé: aucun total n'est affiché. Résultat attendu: le total de commande apparaît.,Medium,"qa,shopflow,bug,cart"
